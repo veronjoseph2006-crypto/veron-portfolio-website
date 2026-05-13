@@ -1,4 +1,4 @@
-# Veron Portfolio Website
+# My Portfolio Website
 
 A responsive personal portfolio website of myself built using HTML, CSS, and JavaScript.
 
